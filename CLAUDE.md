@@ -3,6 +3,12 @@
 > **Helping someone set up their PC or make a game?** Stop here and follow `CLAUDE-SETUP.md`. Everything below is
 > for maintaining the kit itself (the person who built it, working on new features), not for the person using it.
 
+## Status at a glance (updated by `wrap up`; all projects: `PROJECTS.md` in akglv-lv/trading-lab)
+- **Now:** working; last changes Dec 4 (root CLAUDE.md) and Dec 10 (watch-tiktok skill).
+- **Next:** nothing open.
+- **Waiting on owner:** nothing known.
+- **Lives only on the PC:** the games made with the kit live in `Documents\RobloxGames` on each PC (each has its own private repo).
+
 ## What this kit is
 A kit that lets a beginner (the maintainer's sibling, on Windows) make Roblox games with Claude doing the coding.
 The kid brings ideas; Claude builds them and teaches as it goes. They also make a game with a friend, **Phil**,
